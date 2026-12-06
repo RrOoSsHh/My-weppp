@@ -42,7 +42,7 @@ from telegram.ext import (
 
 logging.basicConfig(level=logging.INFO)
 
-TOKEN = os.getenv("BOT_TOKEN", "PUT_TOKEN_HERE")
+TOKEN = os.getenv("BOT_TOKEN", "9064451315:AAH-87epSOprUBDwIPilkhAym_oVzyAS_jc")
 DB_PATH = os.getenv("DB_PATH", "bot.db")
 ALLOWED = {int(x) for x in os.getenv("ALLOWED_USER_IDS", "").split(",") if x.strip()}
 MINUTE_OPTIONS = [5, 10, 30, 60, 120]
